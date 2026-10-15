@@ -31,5 +31,4 @@ Copy the `KeystoneCommand` folder into `World of Warcraft/_retail_/Interface/Add
 - [[Boss Cards|Boss-Cards]]
 - [[Checking Against Your Client|Checking-Against-Your-Client]]
 - [[Reporting a Problem|Reporting-a-Problem]]
-- [[Keeping the Data Current|Keeping-the-Data-Current]]
 - [[License|License]]

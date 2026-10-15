@@ -14,5 +14,3 @@ Type `/kc verify`. It checks, in your client, everything that couldn't be confir
 - what is still marked unconfirmed in the data.
 
 For the most complete report, run it while hosting a listing with at least one applicant and while in a party. It changes nothing; the last report is also saved in the SavedVariables file.
-
-`/kc verify season` is for updating the addon: one copyable block with the game's current Mythic+ dungeon pool (challenge and instance map IDs, timers), each dungeon's bosses from the encounter journal with their abilities' spell IDs, and this week's affixes, each marked as already in the addon or NEW. Open the Group Finder's Mythic+ tab first so the game has loaded the list.
