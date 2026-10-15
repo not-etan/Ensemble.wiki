@@ -1,3 +1,5 @@
+> 🐞 **Build a report to paste into an issue.**
+
 Type `/kc report` (or Settings > Data > *Copy a bug report*). It opens the same copyable window with a bug report that starts with three lines to fill in (what happened, what you expected, how to make it happen again), followed by:
 
 - addon version, client build and language, date;
@@ -9,3 +11,10 @@ Type `/kc report` (or Settings > Data > *Copy a bug report*). It opens the same 
 - the `/kc verify` summary with up to 12 FAIL and WARN lines.
 
 Nothing is sent anywhere: you copy it and paste it into your report. `/kc verify` says whether error capture is active in your client.
+
+> [!NOTE]
+> Nothing is sent anywhere. You copy the report and paste it yourself.
+
+---
+
+← [[🩺 Checking Against Your Client|Checking-Against-Your-Client]] · [[⚖️ License|License]] →
