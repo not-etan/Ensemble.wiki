@@ -1,6 +1,6 @@
 **[[Home]]**
 
-**The tabs**
+**Tabs**
 
 - [[Composition|Composition]]
 - [[Applicants|Applicants]]
@@ -8,9 +8,6 @@
 - [[Dungeon|Dungeon]]
 - [[Plan|Plan]]
 - [[Settings and More|Settings-and-More]]
-
-**More**
-
 - [[Boss Cards|Boss-Cards]]
 - [[Checking Against Your Client|Checking-Against-Your-Client]]
 - [[Reporting a Problem|Reporting-a-Problem]]
