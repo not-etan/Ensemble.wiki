@@ -24,7 +24,7 @@ Copy the `KeystoneCommand` folder into `World of Warcraft/_retail_/Interface/Add
 
 ### Who it's for
 
-Lindormi's Guidance teaches routes up to +4; Keystone Command covers the mechanics and roles that take a group from there to +10 and beyond, for new players, players stepping up and experienced hosts alike.
+Newer players learning how each dungeon works, players pushing toward +12 and beyond learning the details that time keys (must-kicks, dispels, what each dungeon asks for and which classes bring it), and experienced players who want fast decisions and a plan to share with the group.
 
 ### Tabs, by question
 
