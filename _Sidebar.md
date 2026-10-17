@@ -15,4 +15,4 @@
 
 ---
 
-[Repository](https://github.com/not-etan/Keystone-Command) · [Changelog](https://github.com/not-etan/Keystone-Command/blob/main/CHANGELOG.md)
+[Repository](https://github.com/not-etan/Ensemble) · [Changelog](https://github.com/not-etan/Ensemble/blob/main/CHANGELOG.md)

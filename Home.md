@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/not-etan/Keystone-Command/main/branding/banner-1200x300.png" alt="Ensemble" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/not-etan/Ensemble/main/branding/banner-1200x300.png" alt="Ensemble" width="100%"></p>
 
 *A Mythic+ Companion*
 
