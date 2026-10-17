@@ -2,6 +2,10 @@
 
 A walkthrough of any Season dungeon, no group needed. Use it before you list a key or apply to one.
 
+### Which dungeon
+
+On *Auto* (the first entry in the dungeon picker) the tab follows the dungeon you're in, else your Group Finder listing, else the planner's dungeon (one you picked on Composition, else your keystone), and the note beside the picker says which. Pick a dungeon by hand to read another one; your pick holds until the detected dungeon changes (you enter a dungeon, list a key or get a new keystone), then the tab follows again. With "auto dungeon" off in Settings, only a Composition pick is followed.
+
 ### In the order you meet it
 
 Each trash section ("Trash before Merektha") with what happens there, then the boss with its card and its mechanics, and so on to the last boss. Each line names the need, the cast and the mob, its severity, any alternative ("or Freedom"), and what the mechanic does and what to do. Requirements that aren't tied to one place sit under "Throughout the dungeon". Nothing is left out: every requirement of the dungeon shows up somewhere.
@@ -26,7 +30,7 @@ The plan sits at the top and a BLOODLUST marker shows at each spot it's used (se
 
 *top right of the walkthrough*
 
-Opens the boss window on the dungeon this tab shows, at its first boss (in your order). The tab starts on the dungeon the addon detected (your key, listing or zone), so one click opens the right cards; pick another dungeon to read its cards beside its guide. Inside a Season dungeon, the window stays on the one you're in.
+Opens the boss window on the dungeon this tab shows, at its first boss (in your order). On Auto that's the dungeon you're in, listed for or holding a key for, so one click opens the right cards; pick another dungeon to read its cards beside its guide. Inside a Season dungeon, the window stays on the one you're in.
 
 - **Boss cards** in the walkthrough fold with a click and have Edit card, Post to chat and Open in the boss window.
 
