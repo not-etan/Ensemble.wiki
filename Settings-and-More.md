@@ -22,7 +22,7 @@ Drag the bottom-right grip to resize the window. A bigger window gives the panel
 
 ### Colors
 
-Settings > Appearance sets the accent color with a color wheel, a hex box (e.g. `#A78BFA`), ten presets or "Use my class color". Changes apply instantly.
+Settings > Appearance sets the accent color with a color wheel, a hex box (e.g. `#A78BFA`), ten presets or "Use my class color". The accent colors the window's "A Mythic+ Companion" subtitle, the active tab, headings and highlights. Changes apply instantly.
 
 ### Settings
 
