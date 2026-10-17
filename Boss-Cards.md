@@ -4,7 +4,7 @@ Every boss in the 8 Season 2 dungeons (28 in all) has a short card: lines for ev
 
 ### Boss window
 
-*Settings > Boss cards > "Open the boss window"*
+*"Open boss cards" on the Dungeon tab, or Settings > Boss cards > "Open the boss window"*
 
 A small window that opens when you enter a Season dungeon and shows the first boss not yet killed. When a boss dies, it turns to the next card. `<` and `>` flip through the bosses by hand. Where a dungeon lets you choose the boss order (Dungeon tab), the window follows your order. Progress survives a `/reload` and starts over with a new key or another dungeon. Outside a dungeon, "Open the boss window" shows the dungeon you're checking (pick another in the dungeon picker).
 

@@ -22,6 +22,12 @@ Filters boss notes to that role plus everyone's, and needs to the ones that role
 
 The plan sits at the top and a BLOODLUST marker shows at each spot it's used (see the Plan tab).
 
+### Open boss cards
+
+*top right of the walkthrough*
+
+Opens the boss window on the dungeon this tab shows, at its first boss (in your order). The tab starts on the dungeon the addon detected (your key, listing or zone), so one click opens the right cards; pick another dungeon to read its cards beside its guide. Inside a Season dungeon, the window stays on the one you're in.
+
 - **Boss cards** in the walkthrough fold with a click and have Edit card, Post to chat and Open in the boss window.
 
 ### Best value here
