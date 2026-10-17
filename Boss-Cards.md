@@ -4,9 +4,9 @@ Every boss in the 8 Season 2 dungeons (28 in all) has a short card: lines for ev
 
 ### Boss window
 
-*`/kc boss`, or Settings > Boss cards*
+*`/ens boss`, or Settings > Boss cards*
 
-A small window that opens when you enter a Season dungeon and shows the first boss not yet killed. When a boss dies, it turns to the next card. `<` and `>` flip through the bosses by hand. Where a dungeon lets you choose the boss order (Dungeon tab), the window follows your order. Progress survives a `/reload` and starts over with a new key or another dungeon. Outside a dungeon, `/kc boss` shows the dungeon you're checking, and `/kc boss <dungeon>` opens a specific one.
+A small window that opens when you enter a Season dungeon and shows the first boss not yet killed. When a boss dies, it turns to the next card. `<` and `>` flip through the bosses by hand. Where a dungeon lets you choose the boss order (Dungeon tab), the window follows your order. Progress survives a `/reload` and starts over with a new key or another dungeon. Outside a dungeon, `/ens boss` shows the dungeon you're checking, and `/ens boss <dungeon>` opens a specific one.
 
 ### What it shows
 
@@ -34,7 +34,7 @@ Every card sits in the walkthrough where you meet that boss, with Edit card, Pos
 
 ### Checking it
 
-`/kc verify` checks the boss window's events and the encounter journal (each dungeon's journal entry and how it was found), and lists any unconfirmed boss lines.
+`/ens verify` checks the boss window's events and the encounter journal (each dungeon's journal entry and how it was found), and lists any unconfirmed boss lines.
 
 ---
 

@@ -10,7 +10,7 @@ This week's affixes are read from the game and filtered by key level (+5 to +11 
 
 ### History
 
-Every Mythic+ key you start is recorded on your own machine when it ends (timed with its upgrade, over time, or abandoned if you leave): dungeon, level, time against the timer, deaths, affixes, the group's specs and the gaps it had. The right side compares your timed rate with and without each gap once there are at least three finished keys on each side, plus a per-dungeon summary. Filter by dungeon, untick "Record my keys" to pause, or clear it (two clicks); `/kc reset confirm` also clears it. A `/reload` or reconnect inside a key keeps the run. Keeps the last 500 keys; practice runs are skipped. Each finished key gets a **lesson** line ("Over time with no Bloodlust / Heroism and no Poison dispel...", "Timed despite no battle rez").
+Every Mythic+ key you start is recorded on your own machine when it ends (timed with its upgrade, over time, or abandoned if you leave): dungeon, level, time against the timer, deaths, affixes, the group's specs and the gaps it had. The right side compares your timed rate with and without each gap once there are at least three finished keys on each side, plus a per-dungeon summary. Filter by dungeon, untick "Record my keys" to pause, or clear it (two clicks); `/ens reset confirm` also clears it. A `/reload` or reconnect inside a key keeps the run. Keeps the last 500 keys; practice runs are skipped. Each finished key gets a **lesson** line ("Over time with no Bloodlust / Heroism and no Poison dispel...", "Timed despite no battle rez").
 
 ### Season changes
 
@@ -18,7 +18,7 @@ Dungeons are identified by the game's map IDs, not their names, so the addon wor
 
 ### Window size and text size
 
-Drag the bottom-right grip to resize the window. A bigger window gives the panels more room; the text stays the same size. Text size is its own setting: Settings > Appearance > Text size (80% to 125%) or `/kc text 110`. Click "Unlocked/Locked" in the title bar, tick "Lock window" in Settings, or type `/kc lock` to stop moving and resizing; `/kc unlock` reverses it.
+Drag the bottom-right grip to resize the window. A bigger window gives the panels more room; the text stays the same size. Text size is its own setting: Settings > Appearance > Text size (80% to 125%) or `/ens text 110`. Click "Unlocked/Locked" in the title bar, tick "Lock window" in Settings, or type `/ens lock` to stop moving and resizing; `/ens unlock` reverses it.
 
 ### Colors
 
@@ -26,7 +26,7 @@ Settings > Appearance sets the accent color with a color wheel, a hex box (e.g. 
 
 ### Settings
 
-One window with sections down the left: *General* (presets, which group Composition and Plan show, summary view, explanations, auto dungeon, auto-open on listing, minimap button, the tour), *What to check*, *Group Finder* (applicant panels and tooltips, listing markers, the Sign Up line), *Party chat*, *Boss cards* (auto-open, all roles, fade in combat, lock, text size), *Appearance* and *Data* (record keys, clear history, reset everything, copy a bug report, Sources). Resetting everything (also `/kc reset confirm`) wipes saved comps, the planner comp, every setting, run history, boss-card edits, Bloodlust timing, boss order and the error log, and clears this session's hand-picked assignments and boss progress; it can't be undone. Hover any option for a one-line explanation; each section has its own *Reset section*. **Presets:** *Learning* or *Expert*, then adjust anything. The addon is also listed in Blizzard's Options > AddOns.
+One window with sections down the left: *General* (presets, which group Composition and Plan show, summary view, explanations, auto dungeon, auto-open on listing, minimap button, the tour), *What to check*, *Group Finder* (applicant panels and tooltips, listing markers, the Sign Up line), *Party chat*, *Boss cards* (auto-open, all roles, fade in combat, lock, text size), *Appearance* and *Data* (record keys, clear history, reset everything, copy a bug report, Sources). Resetting everything (also `/ens reset confirm`) wipes saved comps, the planner comp, every setting, run history, boss-card edits, Bloodlust timing, boss order and the error log, and clears this session's hand-picked assignments and boss progress; it can't be undone. Hover any option for a one-line explanation; each section has its own *Reset section*. **Presets:** *Learning* or *Expert*, then adjust anything. The addon is also listed in Blizzard's Options > AddOns.
 
 > [!WARNING]
 > Resetting everything can't be undone.
@@ -35,21 +35,21 @@ One window with sections down the left: *General* (presets, which group Composit
 
 | Command | What it does |
 |---|---|
-| `/kc` | Open or close the window |
-| `/kc composition` · `applicants` · `dungeons` · `plan` · `history` · `settings` | Open a tab |
-| `/kc planner` · `/kc party` | Show the planner or your party |
-| `/kc glossary` · `/kc tour` | Open the glossary or replay the tour |
-| `/kc sources` | The guides the data comes from |
-| `/kc bestkey` | Rank every dungeon for your group |
-| `/kc dungeon <name \| auto \| none>` | Choose the dungeon to check against |
-| `/kc boss [dungeon]` | Open or close the boss window |
-| `/kc text <80-125>` | Set the text size |
-| `/kc panel below \| right \| dock` | Move the applicant panel |
-| `/kc lock` · `/kc unlock` | Lock or unlock the window |
-| `/kc minimap` | Show or hide the minimap button |
-| `/kc verify` | Check the addon against your game client |
-| `/kc report` | Build a bug report to copy |
-| `/kc reset confirm` | Reset all saved data and settings |
+| `/ens` | Open or close the window |
+| `/ens composition` · `applicants` · `dungeons` · `plan` · `history` · `settings` | Open a tab |
+| `/ens planner` · `/ens party` | Show the planner or your party |
+| `/ens glossary` · `/ens tour` | Open the glossary or replay the tour |
+| `/ens sources` | The guides the data comes from |
+| `/ens bestkey` | Rank every dungeon for your group |
+| `/ens dungeon <name \| auto \| none>` | Choose the dungeon to check against |
+| `/ens boss [dungeon]` | Open or close the boss window |
+| `/ens text <80-125>` | Set the text size |
+| `/ens panel below \| right \| dock` | Move the applicant panel |
+| `/ens lock` · `/ens unlock` | Lock or unlock the window |
+| `/ens minimap` | Show or hide the minimap button |
+| `/ens verify` | Check the addon against your game client |
+| `/ens report` | Build a bug report to copy |
+| `/ens reset confirm` | Reset all saved data and settings |
 
 ---
 

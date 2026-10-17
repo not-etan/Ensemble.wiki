@@ -23,7 +23,7 @@ A colored edge stripe on each listing, a bar on the left plus a faint tint showi
 
 ### A line for your Sign Up note
 
-When you click Sign Up, a small box under Blizzard's dialog holds a line about you: "Enh Shaman, 2950, timed +13 here. Brings Bloodlust, Poison dispel." (your spec, your M+ rating, your best run of that dungeon this season, and what you'd add to that group, kept to about 120 characters). Click it, Ctrl+C, and paste it into the note yourself: the addon never types into Blizzard's dialog. It still appears when another addon changes Blizzard's Sign Up dialog code, and `/kc verify` names any addon that replaced the Group Finder code the addon relies on, with the feature it affects. Settings > Group Finder > "A line for your Sign Up note" turns it off.
+When you click Sign Up, a small box under Blizzard's dialog holds a line about you: "Enh Shaman, 2950, timed +13 here. Brings Bloodlust, Poison dispel." (your spec, your M+ rating, your best run of that dungeon this season, and what you'd add to that group, kept to about 120 characters). Click it, Ctrl+C, and paste it into the note yourself: the addon never types into Blizzard's dialog. It still appears when another addon changes Blizzard's Sign Up dialog code, and `/ens verify` names any addon that replaced the Group Finder code the addon relies on, with the feature it affects. Settings > Group Finder > "A line for your Sign Up note" turns it off.
 
 > [!TIP]
 > Click the box, press Ctrl+C, then paste it into Blizzard's Sign Up note.

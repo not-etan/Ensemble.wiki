@@ -31,7 +31,7 @@ Sends a short header, the Bloodlust line, then **one line per player with their 
 
 *button beside it*
 
-Sends one plain line such as "[Keystone Command] Temple of Sethraliss - Missing: Bloodlust / Heroism, Poison dispel (Cytotoxin). Thin: Magic dispel (Imbued Conduction)." A long list goes on to a "(cont.)" line instead of being cut. Hover either button to preview the exact text; a button is dimmed, with the reason on hover, when there's nothing to post yet. "Chat style" beside them opens Settings > Party chat. Raid groups get raid chat; when you're not in a group it only prints for you, and when the game is blocking addon chat it opens in the copy window so you can paste it.
+Sends one plain line such as "[Ensemble] Temple of Sethraliss - Missing: Bloodlust / Heroism, Poison dispel (Cytotoxin). Thin: Magic dispel (Imbued Conduction)." A long list goes on to a "(cont.)" line instead of being cut. Hover either button to preview the exact text; a button is dimmed, with the reason on hover, when there's nothing to post yet. "Chat style" beside them opens Settings > Party chat. Raid groups get raid chat; when you're not in a group it only prints for you, and when the game is blocking addon chat it opens in the copy window so you can paste it.
 
 ### Party chat style (Settings > Party chat)
 

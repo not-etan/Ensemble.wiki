@@ -1,8 +1,8 @@
-<p align="center"><img src="https://raw.githubusercontent.com/not-etan/Keystone-Command/main/branding/banner-1200x300.png" alt="Keystone Command" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/not-etan/Keystone-Command/main/branding/banner-1200x300.png" alt="Ensemble" width="100%"></p>
 
-*Command the key.*
+*A Mythic+ Companion*
 
-Learn the dungeon. Build the group. Make the plan. Command the key.
+Learn the dungeon. Build the group. Time the key.
 
 Mythic+ companion for World of Warcraft: Midnight Season 2 (patch 12.1.5), from forming the group to the last boss.
 It lists the specific utility gaps in a group (interrupts, battle rez, Bloodlust, dispels, CC), shows which raid buffs the group brings, checks the group against what a chosen Season 2 dungeon actually demands, rates Group Finder applicants and the listings you browse by how well they fit, plans kicks and dispels, and shows a boss card for every boss.
@@ -11,16 +11,16 @@ Everything runs inside the game. The addon has no external data sources, no comp
 
 ## Install
 
-Copy the `KeystoneCommand` folder into `World of Warcraft/_retail_/Interface/AddOns/` so the path is `.../AddOns/KeystoneCommand/KeystoneCommand.toc`, then restart the game or type `/reload`.
+Copy the `Ensemble` folder into `World of Warcraft/_retail_/Interface/AddOns/` so the path is `.../AddOns/Ensemble/Ensemble.toc`, then restart the game or type `/reload`.
 
 ## Use
 
 ### Opening it
 
-`/kc` opens the window (also the minimap button, which shows the addon's logo, or the Addon Compartment menu). The first time, a seven-step tour points out the tabs, the dungeon picker, the slots, Needs, the Plan tab, the Applicants tab and the glossary (Skip ends it; replay it from Settings > General or `/kc tour`).
+`/ens` opens the window (also the minimap button, which shows the addon's logo, or the Addon Compartment menu). The first time, a seven-step tour points out the tabs, the dungeon picker, the slots, Needs, the Plan tab, the Applicants tab and the glossary (Skip ends it; replay it from Settings > General or `/ens tour`). Messages the addon prints in your own chat start with its emblem and "Ensemble:"; posts to party chat are plain text starting with "[Ensemble]".
 
 > [!TIP]
-> New here? The tour runs the first time you open the window. Replay it any time with `/kc tour`.
+> New here? The tour runs the first time you open the window. Replay it any time with `/ens tour`.
 
 ### Who it's for
 
@@ -32,15 +32,15 @@ Newer players learning how each dungeon works, players pushing toward +12 and be
 
 ### Data date
 
-The Dungeon tab, Settings > Data, `/kc report` and `/kc verify` show which patch the data is for and the newest Blizzard hotfix post it was checked against.
+The Dungeon tab, Settings > Data, `/ens report` and `/ens verify` show which patch the data is for and the newest Blizzard hotfix post it was checked against.
 
 ### Sources
 
-The dungeon, boss and class data is written from published guides (Method.gg, Icy Veins, Wowhead and Raider.IO's quick boss guides) and checked against Blizzard's hotfix notes. *Sources* (in Settings > Data, beside the data line on the Dungeon tab, or `/kc sources`) lists each site's guide index with a link to copy. Keystone Command isn't affiliated with these sites.
+The dungeon, boss and class data is written from published guides (Method.gg, Icy Veins, Wowhead and Raider.IO's quick boss guides) and checked against Blizzard's hotfix notes. *Sources* (in Settings > Data, beside the data line on the Dungeon tab, or `/ens sources`) lists each site's guide index with a link to copy. Ensemble isn't affiliated with these sites.
 
 ### Words
 
-A *need* is something a group should be able to do (Bloodlust, Poison dispel, kicks); a *gap* is a need the group is MISSING or THIN on; an *assignment* is one player's job in the plan (kick this cast, dispel that debuff). The glossary (`?` in the title bar, or `/kc glossary`) lists every term.
+A *need* is something a group should be able to do (Bloodlust, Poison dispel, kicks); a *gap* is a need the group is MISSING or THIN on; an *assignment* is one player's job in the plan (kick this cast, dispel that debuff). The glossary (`?` in the title bar, or `/ens glossary`) lists every term.
 
 
 ## 📚 Pages
