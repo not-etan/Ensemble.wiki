@@ -2,18 +2,11 @@
 
 Every boss in the 8 Season 2 dungeons (28 in all) has a short card: lines for everyone (ALL) and separate TANK, HEAL and DPS lines, each a short instruction saying what to do (the why is in the Dungeon walkthrough). They're written in our own words from four sets of Season 2 guides (Method.gg, Icy Veins, Wowhead and Raider.IO's quick boss guides, read as written guides only) and checked in game against the dungeon journal. Every line is currently confirmed; a future line that only one source states, or where they disagree, shows as *unconfirmed*.
 
-### Your route, pull by pull (Mythic Dungeon Tools)
-
-When MDT is loaded and the dungeon has a route selected in it, the Plan tab adds *Your route*: each pull that has a job ("Pull 3: Risen Hexer x2, Phantom Hex Priest"), with its kicks and dispels and who takes them ("Kick Hex Volley: Outlaw Rogue 1st, Fire Mage 2nd"), yours marked YOU. Six pulls show, "+N more" opens the rest; inside a key it starts at the pull you're on. A route imported or received from a party member becomes MDT's current route and replaces the old one within two seconds. The boss window shows the pull you're on (PULL row, your assignments highlighted) and the one after it ("NEXT: Next: pull 5 (2 assignments for you)"), moving on as the key's enemy count passes each pull's running total and as bosses die. Settings > Boss cards > "Pull-by-pull assignments from my Mythic Dungeon Tools route" turns it off; without MDT or a route nothing changes. `/kc verify` reports the MDT version, the matched dungeon, the route and whether the enemy count can be read during a key.
-
-> [!IMPORTANT]
-> Keystone Command isn't affiliated with or supported by Mythic Dungeon Tools, so an MDT update may break route features until Keystone Command catches up.
-
 ### Boss window
 
 *`/kc boss`, or Settings > Boss cards*
 
-A small window that opens when you enter a Season dungeon and shows the first boss not yet killed. When a boss dies, it turns to the next card. `<` and `>` flip through the bosses by hand. Progress survives a `/reload` and starts over with a new key or another dungeon. Outside a dungeon, `/kc boss` shows the dungeon you're checking, and `/kc boss <dungeon>` opens a specific one.
+A small window that opens when you enter a Season dungeon and shows the first boss not yet killed. When a boss dies, it turns to the next card. `<` and `>` flip through the bosses by hand. Where a dungeon lets you choose the boss order (Dungeon tab), the window follows your order. Progress survives a `/reload` and starts over with a new key or another dungeon. Outside a dungeon, `/kc boss` shows the dungeon you're checking, and `/kc boss <dungeon>` opens a specific one.
 
 ### What it shows
 
@@ -41,7 +34,7 @@ Every card sits in the walkthrough where you meet that boss, with Edit card, Pos
 
 ### Checking it
 
-`/kc verify` checks the boss window's events and the encounter journal, and lists any unconfirmed boss lines.
+`/kc verify` checks the boss window's events and the encounter journal (each dungeon's journal entry and how it was found), and lists any unconfirmed boss lines.
 
 ---
 

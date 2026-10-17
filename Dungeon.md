@@ -6,9 +6,13 @@ A walkthrough of any Season dungeon, no group needed. Use it before you list a k
 
 Each trash section ("Trash before Merektha") with what happens there, then the boss with its card and its mechanics, and so on to the last boss. Each line names the need, the cast and the mob, its severity, any alternative ("or Freedom"), and what the mechanic does and what to do. Requirements that aren't tied to one place sit under "Throughout the dungeon". Nothing is left out: every requirement of the dungeon shows up somewhere.
 
-### Your route's order
+### Order
 
-With Mythic Dungeon Tools loaded and a route selected for the dungeon, the walkthrough follows your route instead: trash sections become your pulls ("Pulls 1-4 of your route"), in your order, and bosses come where your route kills them. Mechanics never change with the order. A requirement your route doesn't pull stays in its guide section, marked "not in your route's pulls"; a boss the route never reaches comes last, marked. With no MDT or no route, the guides' order is used (the trash sections are from Method.gg's and Icy Veins' Season 2 guides).
+The guides' order (the trash sections are from Method.gg's and Icy Veins' Season 2 guides).
+
+### Boss order
+
+Where groups can choose which boss comes first, the bosses that can swap have "Move earlier" and "Move later" under them (each says which boss it swaps with). This season that's The Blinding Vale's first two bosses: right to Ikuzz the Light Hunter or left to the Lightblossom Trinity. Each trash section moves with the boss it leads to, and the bosses are numbered in your order. Your order is saved per dungeon; "Reset to the guides' order" goes back. It also sets the Bloodlust order and which boss the boss window starts on and turns to next. Other dungeons have a fixed order and show no buttons.
 
 ### Show: All / Tank / Healer / DPS
 

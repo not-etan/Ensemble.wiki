@@ -34,6 +34,10 @@ Newer players learning how each dungeon works, players pushing toward +12 and be
 
 The Dungeon tab, Settings > Data, `/kc report` and `/kc verify` show which patch the data is for and the newest Blizzard hotfix post it was checked against.
 
+### Sources
+
+The dungeon, boss and class data is written from published guides (Method.gg, Icy Veins, Wowhead and Raider.IO's quick boss guides) and checked against Blizzard's hotfix notes. *Sources* (in Settings > Data, beside the data line on the Dungeon tab, or `/kc sources`) lists each site's guide index with a link to copy. Keystone Command isn't affiliated with these sites.
+
 ### Words
 
 A *need* is something a group should be able to do (Bloodlust, Poison dispel, kicks); a *gap* is a need the group is MISSING or THIN on; an *assignment* is one player's job in the plan (kick this cast, dispel that debuff). The glossary (`?` in the title bar, or `/kc glossary`) lists every term.
