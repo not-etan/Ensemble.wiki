@@ -14,7 +14,7 @@ Every Mythic+ key you start is recorded on your own machine when it ends (timed 
 
 ### Season changes
 
-Dungeons are identified by the game's map IDs, not their names, so the addon works the same in every client language. If the game's Mythic+ dungeon list stops matching the addon's data (a new season), you get one chat warning naming what changed and a banner under Needs until the data is updated.
+The addon checks the game's Mythic+ dungeon list against its own data. If they stop matching (a new season), you get one chat warning naming what changed and a banner under Needs until the data is updated.
 
 ### Window size and text size
 
