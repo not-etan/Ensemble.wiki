@@ -2,7 +2,7 @@
 
 ### Your party or the planner
 
-In a party, or with a Group Finder listing, the slots fill with your real group; otherwise they're the planner, where you pick specs yourself. The mode button in the bar (Automatic, Planner, My party) overrides the automatic choice; `/ens planner` and `/ens party` do the same. "Copy party" puts your current party into the planner.
+In a party, or with a Group Finder listing, the slots fill with your real group; otherwise they're the planner, where you pick specs yourself. The mode button in the bar (Automatic, Planner, My party) overrides the automatic choice. "Copy party" puts your current party into the planner.
 
 ### Planner
 
@@ -66,7 +66,7 @@ The left column shows your best-fit applicants instead, one row each with the ra
 
 ### Best key for this group
 
-The "Best key" button beside the dungeon picker (or `/ens bestkey`) ranks all eight Season dungeons by how well the current group covers them: ready, or how many needs are missing or thin, with the worst ones named. Your own keystone is marked and checked at its level. Click a dungeon to check the group against it.
+The "Best key" button beside the dungeon picker ranks all eight Season dungeons by how well the current group covers them: ready, or how many needs are missing or thin, with the worst ones named. Your own keystone is marked and checked at its level. Click a dungeon to check the group against it.
 
 ### Colors
 

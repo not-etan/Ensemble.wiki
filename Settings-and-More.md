@@ -18,7 +18,7 @@ The addon checks the game's Mythic+ dungeon list against its own data. If they s
 
 ### Window size and text size
 
-Drag the bottom-right grip to resize the window. A bigger window gives the panels more room; the text stays the same size. Text size is its own setting: Settings > Appearance > Text size (80% to 125%) or `/ens text 110`. Click "Unlocked/Locked" in the title bar, tick "Lock window" in Settings, or type `/ens lock` to stop moving and resizing; `/ens unlock` reverses it.
+Drag the bottom-right grip to resize the window. A bigger window gives the panels more room; the text stays the same size. Text size is its own setting: Settings > Appearance > Text size (80% to 125%). Click "Unlocked/Locked" in the title bar or tick "Lock window" in Settings to stop moving and resizing.
 
 ### Colors
 
@@ -36,20 +36,13 @@ One window with sections down the left: *General* (presets, which group Composit
 | Command | What it does |
 |---|---|
 | `/ens` | Open or close the window |
-| `/ens composition` · `applicants` · `dungeons` · `plan` · `history` · `settings` | Open a tab |
-| `/ens planner` · `/ens party` | Show the planner or your party |
-| `/ens glossary` · `/ens tour` | Open the glossary or replay the tour |
-| `/ens sources` | The guides the data comes from |
-| `/ens bestkey` | Rank every dungeon for your group |
-| `/ens dungeon <name \| auto \| none>` | Choose the dungeon to check against |
-| `/ens boss [dungeon]` | Open or close the boss window |
-| `/ens text <80-125>` | Set the text size |
-| `/ens panel below \| right \| dock` | Move the applicant panel |
-| `/ens lock` · `/ens unlock` | Lock or unlock the window |
 | `/ens minimap` | Show or hide the minimap button |
 | `/ens verify` | Check the addon against your game client |
 | `/ens report` | Build a bug report to copy |
 | `/ens reset confirm` | Reset all saved data and settings |
+| `/ens help` | List these commands |
+
+Everything else (tabs, the planner or your party, the dungeon, lock, text size, the applicant panel, the glossary, sources, the tour, best key and the boss window) is done with the window's own buttons and Settings.
 
 ---
 

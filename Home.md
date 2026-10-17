@@ -17,10 +17,10 @@ Copy the `Ensemble` folder into `World of Warcraft/_retail_/Interface/AddOns/` s
 
 ### Opening it
 
-`/ens` opens the window (also the minimap button, which shows the addon's logo, or the Addon Compartment menu). The first time, a seven-step tour points out the tabs, the dungeon picker, the slots, Needs, the Plan tab, the Applicants tab and the glossary (Skip ends it; replay it from Settings > General or `/ens tour`). Messages the addon prints in your own chat start with its emblem and "Ensemble:"; posts to party chat are plain text starting with "[Ensemble]".
+`/ens` opens the window (also the minimap button, which shows the addon's logo, or the Addon Compartment menu). The first time, a seven-step tour points out the tabs, the dungeon picker, the slots, Needs, the Plan tab, the Applicants tab and the glossary (Skip ends it; replay it from Settings > General). Messages the addon prints in your own chat start with its emblem and "Ensemble:"; posts to party chat are plain text starting with "[Ensemble]".
 
 > [!TIP]
-> New here? The tour runs the first time you open the window. Replay it any time with `/ens tour`.
+> New here? The tour runs the first time you open the window. Replay it any time from Settings > General.
 
 ### Who it's for
 
@@ -36,11 +36,11 @@ The Dungeon tab, Settings > Data, `/ens report` and `/ens verify` show which pat
 
 ### Sources
 
-The dungeon, boss and class data is written from published guides (Method.gg, Icy Veins, Wowhead and Raider.IO's quick boss guides) and checked against Blizzard's hotfix notes. *Sources* (in Settings > Data, beside the data line on the Dungeon tab, or `/ens sources`) lists each site's guide index with a link to copy. Ensemble isn't affiliated with these sites.
+The dungeon, boss and class data is written from published guides (Method.gg, Icy Veins, Wowhead and Raider.IO's quick boss guides) and checked against Blizzard's hotfix notes. *Sources* (in Settings > Data, or beside the data line on the Dungeon tab) lists each site's guide index with a link to copy. Ensemble isn't affiliated with these sites.
 
 ### Words
 
-A *need* is something a group should be able to do (Bloodlust, Poison dispel, kicks); a *gap* is a need the group is MISSING or THIN on; an *assignment* is one player's job in the plan (kick this cast, dispel that debuff). The glossary (`?` in the title bar, or `/ens glossary`) lists every term.
+A *need* is something a group should be able to do (Bloodlust, Poison dispel, kicks); a *gap* is a need the group is MISSING or THIN on; an *assignment* is one player's job in the plan (kick this cast, dispel that debuff). The glossary (`?` in the title bar) lists every term.
 
 
 ## 📚 Pages

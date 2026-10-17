@@ -63,7 +63,7 @@ Set it with the -/+ buttons (or it's read from your own keystone when it matches
 
 ### Group Finder panel
 
-A compact version of the list docks under the Group Finder window while you host, as wide as the window with applicants in two columns. "Dock right" in its header moves it beside the window instead (single column); "Dock below" moves it back. Drag it anywhere to move it freely; it stays there until you click its "Dock" button, tick "Keep the panel docked" in Settings, or type `/ens panel below` / `/ens panel right`. Turn it off in Settings.
+A compact version of the list docks under the Group Finder window while you host, as wide as the window with applicants in two columns. "Dock right" in its header moves it beside the window instead (single column); "Dock below" moves it back. Drag it anywhere to move it freely; it stays there until you click its "Dock" button, or tick "Keep the panel docked" in Settings. Turn it off in Settings.
 
 ### Invite
 
