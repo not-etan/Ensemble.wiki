@@ -34,7 +34,7 @@ Every card sits in the walkthrough where you meet that boss, with Edit card, Pos
 
 ### Checking it
 
-`/ens verify` checks the boss window's events and the encounter journal (each dungeon's journal entry and how it was found), and lists any unconfirmed boss lines.
+`/ens verify` checks the boss window's events and the encounter journal (each dungeon's journal entry and how it was found, and a warning when an entry is found but lists no bosses or abilities), and lists any unconfirmed boss lines.
 
 ---
 
