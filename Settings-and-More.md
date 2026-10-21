@@ -18,7 +18,7 @@ The addon checks the game's Mythic+ dungeon list against its own data. If they s
 
 ### Window size and text size
 
-Drag the bottom-right grip to resize the window. A bigger window gives the panels more room; the text stays the same size. Text size is its own setting: Settings > Appearance > Text size (80% to 125%). Click "Unlocked/Locked" in the title bar or tick "Lock window" in Settings to stop moving and resizing.
+Drag the bottom-right grip to resize the window. A bigger window gives the panels more room; the text stays the same size. Text size is its own setting: Settings > Appearance > Text size (80% to 125%). A button label too long for its button at a larger size uses a slightly smaller size (never smaller than at 100%), so it isn't cut short. The boss window and the Group Finder applicant panel always sit on top of the main window. Click "Unlocked/Locked" in the title bar or tick "Lock window" in Settings to stop moving and resizing.
 
 ### Colors
 
