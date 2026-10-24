@@ -67,10 +67,34 @@ A compact version of the list docks under the Group Finder window while you host
 
 ### Invite
 
-Each applicant card (and each row under the Composition slots) has an Invite button that invites that application to your group, a premade group as one. It changes to "Invited" afterward. It's off, with the reason in its tooltip, when you're not the leader or an assistant, when the group has no room for them, or when they've already been invited. Inviting needs a click by the game's rules, so the addon never invites on its own.
+Each applicant card (and each row under the Composition slots) has an Invite button that invites that application to your group, a premade group as one. It changes to "Invited" afterward. It's off, with the reason in its tooltip, when you're not the leader or an assistant, when the group has no room for them, or when they've already been invited.
 
 > [!NOTE]
-> The addon never invites anyone on its own. Every invite takes your click.
+> Ensemble only invites when you click.
+
+### Fill group
+
+A band at the top of the applicant cards looks for a full group among your applicants (your party, anyone already invited, and applicants for every open slot: always one tank, one healer and three DPS) that covers what the key needs, and invites it with one click: the **Fill group (4)** button glows while a group passes, the four cards are tagged IN PLAN, and a dot shows on the Applicants tab when you're on another tab. Click the band for the full plan: each player, the group after they join, why this group (the highest total fit of the groups that pass, and the next best), and who was skipped. When nothing passes yet, the band says what it's waiting for ("Waiting for Bloodlust: Shaman, Mage, Evoker or Hunter") and the plan shows the closest group and what it's short of. The line under the dungeon picker adds the pool check: "Pool covers every need", or "Nobody applying brings: Bloodlust". The click plans again on the latest applicants and invites only if the group is the one you saw; right after the plan changes, the button waits a moment so a click never lands on a group you didn't see. If someone declines, the slot reopens and the plan picks a replacement by the same rules. Never a partial group: nothing is invited until a full one passes. Ensemble only invites when you click.
+
+### How complete the group must be
+
+Settings > Fill group sets the level. *Relaxed*: no critical need missing. *Standard*: no critical or high need missing (battle rez is a high need, trash included). *Strict*: nothing medium or worse missing, and no critical or high need thin. *Match the key level* (the default) uses Relaxed up to +6, Standard from +7 and Strict from +12. Needs you untick in What to check stay out. A need only counts when someone brings it from a dependable source: optional talents count (if "Count optional talents" is on), but pets, conditional and long-cooldown abilities, unconfirmed ones and players whose spec the game hasn't shared don't, so a Mass Dispel or an Imp can't make a group pass. A Holy Paladin's Intercession counts as a thin battle rez when no Death Knight, Druid or Warlock is in the group: enough for Relaxed and Standard, not for Strict.
+
+### Always require
+
+On top of the level, each dungeon has its musts: Bloodlust, plus every need the dungeon's boss cards list (Den of Nalorakk: Poison dispel for Toxic Spores, interrupts for Winter's Shroud, Magic dispel for Glacial Torment, Freedom for Rimeshatter). Low-severity ones start unticked. Untick any, or "+ Add a need" from the dungeon's other needs (trash); "Back to boss needs" goes back. They follow the key you're running (your listing, else your keystone), you can pick another dungeon to edit, and they're saved per dungeon. A must passes when it isn't missing; Strict also wants it not thin. A missing must stops every level.
+
+### Who can be invited
+
+A minimum M+ rating and a minimum item level, each from *Suggested for the key* (the rating from timing every dungeon two levels below the key, the item level that a key two levels lower drops at the end of the run, read from the game; both off up to +6), *From my listing* (your listing's own minimums) or *Custom*. Also skip players with the game's leaver flag, and players the game sends no rating or item level for. A premade applying together is all or nothing. Skipped applicants stay on the list, dimmed, tagged SKIPPED with the reason.
+
+### Auto-fill
+
+Tick "Auto-fill" on the band to be told when a full group passes, for this listing (Settings > Fill group can turn it on for every new listing). After a short wait (15 seconds by default, so more players can apply) you hear the ready-check sound and see the plan: the panel by the Group Finder turns into the plan with Review and Fill group, and when both the window and the Group Finder are closed, a small pop-up shows it instead. Auto-fill never invites by itself: you click Fill group. "Back to list" (or a plan that stops passing) puts the applicant list back.
+
+### One click or one per click
+
+The first fill tries every invite on one click and checks a few seconds later that the game took them all. If it took only some, the button becomes "Invite next (2 of 4)" and invites one player per click from then on, until the next game update. `/ens verify` shows how the last fill went.
 
 ### Compare
 

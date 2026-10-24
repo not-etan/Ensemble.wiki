@@ -8,7 +8,7 @@ What you personally do in this key, from the plan: your kicks (and your place in
 
 ### Bloodlust
 
-When to use it, numbered in dungeon order (your boss order where the dungeon allows a choice): "1. Mchimba the Embalmer (on pull)". Each dungeon starts with a suggested default. Tanks and routes differ, so it's yours to set: click a line to move it to another boss or trash section, add a short note ("at 40%") or remove it; "+ Add a Bloodlust" adds one (up to four); "Reset to the default" undoes your changes. Your timing is saved per dungeon. It shows in the Dungeon walkthrough, in the boss window ("LUST" on that boss) and as the second line of the assignments post ("Lust: Mchimba the Embalmer (on pull) > Dazar, the First King (on pull)").
+When to use it, numbered in dungeon order (your boss order where the dungeon allows a choice): "1. Mchimba the Embalmer (on pull)". Each dungeon starts with a suggested default; where you can choose the boss order, the default's first Bloodlust goes on whichever boss you do first (The Blinding Vale: Ikuzz "at 50%", or the Lightblossom Trinity "after the first garden"). Tanks and routes differ, so it's yours to set: click a line to move it to another boss or trash section, add a short note ("at 40%") or remove it; "+ Add a Bloodlust" adds one (up to four); "Reset to the default" undoes your changes. Your timing is saved per dungeon. It shows in the Dungeon walkthrough, in the boss window ("LUST" on that boss) and as the second line of the assignments post ("Lust: Mchimba the Embalmer (on pull) > Dazar, the First King (on pull)").
 
 ### Assignments
 
@@ -25,7 +25,7 @@ Click an assignment line to choose who takes it. For a kick, click players to ad
 
 *button under the list*
 
-Sends a short header, the Bloodlust line, then **one line per player with their name first** ("Ryvax: KICK Essence Disruption [Temple Disruptor] 2nd, Lightning Bolt [Storm Adept] 2nd."), then the kick-first order and anything nobody can handle ("Nobody can remove Bleed (Cutpurse): use defensives."). Lines go out a moment apart so chat doesn't throttle them; a player whose line is too long for one chat message gets a second line ("Ryvax (cont.): ..."), so nothing is dropped or cut. A long Bloodlust plan goes on to a "Lust (cont.):" line the same way. If the game is blocking addon chat at that moment (it can inside a key), the text opens in the copy window instead so you can paste it.
+Sends a short header, the Bloodlust line, then **one line per player with their name first** ("Ryvax: KICK Essence Disruption [Temple Disruptor] 2nd, Lightning Bolt [Storm Adept] 2nd."), then the kick-first order and anything nobody can handle ("Nobody can remove Bleed (Cutpurse): use defensives (Guardian Spirit)." names the defensives your group has, or "..., and nobody has a defensive for it."). Lines go out a moment apart so chat doesn't throttle them; a player whose line is too long for one chat message gets a second line ("Ryvax (cont.): ..."), so nothing is dropped or cut. A long Bloodlust plan goes on to a "Lust (cont.):" line the same way. If the game is blocking addon chat at that moment (it can inside a key), the text opens in the copy window instead so you can paste it.
 
 ### Post gaps
 
