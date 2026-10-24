@@ -82,19 +82,19 @@ Settings > Fill group sets the level. *Relaxed*: no critical need missing. *Stan
 
 ### Always require
 
-On top of the level, each dungeon has its musts: Bloodlust, plus every need the dungeon's boss cards list (Den of Nalorakk: Poison dispel for Toxic Spores, interrupts for Winter's Shroud, Magic dispel for Glacial Torment, Freedom for Rimeshatter). Low-severity ones start unticked. Untick any, or "+ Add a need" from the dungeon's other needs (trash); "Reset needs" puts back Bloodlust and the boss needs. Both buttons sit right under the dungeon's list. They follow the key you're running (your listing, else your keystone), you can pick another dungeon to edit, and they're saved per dungeon. A must passes when it isn't missing; Strict also wants it not thin. A missing must stops every level.
+On top of the level, each dungeon has its musts: Bloodlust, plus every need the dungeon's boss cards list (Den of Nalorakk: Poison dispel for Toxic Spores, interrupts for Winter's Shroud, Magic dispel for Glacial Torment, Freedom for Rimeshatter). Low-severity ones start unticked. Untick any, or "+ Add a need" from the dungeon's other needs (trash); "Reset needs" puts back Bloodlust and the boss needs. Both buttons sit right under the dungeon's list. They follow the key the Applicants tab is on (your listing, the dungeon you're in, or your pick there), else your keystone, and the note under them says which; you can pick another dungeon to edit, and they're saved per dungeon. A must passes when it isn't missing; Strict also wants it not thin. A missing must stops every level. A must that passes but is thin shows "(thin)" in the plan and is listed with the thin needs.
 
 ### Who can be invited
 
-A minimum M+ rating and a minimum item level, each from *Suggested for the key* (the rating from timing every dungeon two levels below the key, the item level that a key two levels lower drops at the end of the run, read from the game; both off up to +6), *From my listing* (your listing's own minimums) or *Custom*. When the game gives no item level for the key, the suggested item level stays off (Settings shows "Not in force"); use your listing's or a custom number. Also skip players with the game's leaver flag, and players the game sends no rating or item level for. A premade applying together is all or nothing. Skipped applicants stay on the list, dimmed, tagged SKIPPED with the reason.
+A minimum M+ rating and a minimum item level, each from *Suggested for the key* (the rating from timing every dungeon two levels below the key, the item level that a key two levels lower drops at the end of the run, read from the game; both off up to +6), *From my listing* (your listing's own minimums) or *Custom*. The "-" and "+" buttons switch to Custom, starting from the number shown. When the game gives no item level for the key, the suggested item level stays off (Settings shows "Not in force"); use your listing's or a custom number. Also skip players with the game's leaver flag, and players the game sends no rating or item level for. A premade applying together is all or nothing. Skipped applicants stay on the list, dimmed, tagged SKIPPED with the reason.
 
 ### Auto-fill
 
-Tick "Auto-fill" on the band to be told when a full group passes, for this listing (Settings > Fill group can turn it on for every new listing). After a short wait (15 seconds by default, so more players can apply) you hear a chime and see the plan: the panel by the Group Finder turns into the plan with Review and Fill group, and when both the window and the Group Finder are closed, a small pop-up shows it instead. Auto-fill never invites by itself: you click Fill group. "Back to list" (or a plan that stops passing) puts the applicant list back. The sound is Ensemble's own chime by default; Settings > Fill group can switch it to the game's ready-check sound (the Play button lets you hear it) or turn it off.
+Tick "Auto-fill" on the band to be told when a full group passes, for this listing (Settings > Fill group can turn it on for every new listing). After a short wait (15 seconds by default, so more players can apply) you hear a chime and see the plan: the panel by the Group Finder turns into the plan with Review and Fill group, and when both the window and the Group Finder are closed, a small pop-up shows it instead. Auto-fill never invites by itself: you click Fill group. "Back to list" (or a plan that stops passing) puts the applicant list back. The sound is Ensemble's own chime by default; Settings > Fill group can switch it to the game's ready-check sound (the Play button lets you hear it) or turn it off. With game sound turned off, neither plays.
 
 ### One click or one per click
 
-The first fill tries every invite on one click and checks a few seconds later that the game took them all. If it took only some, the button becomes "Invite next (2 of 4)" and invites one player per click from then on, until the next game update. `/ens verify` shows how the last fill went.
+The first fill tries every invite on one click and checks a few seconds later that the game took them all. If it took only some, the button becomes "Invite next (2 of 4)" and invites one player per click from then on, until the next game update. `/ens verify` shows how the last fill went, and after a fill that sent every invite on one click it keeps saying so until the next game update.
 
 ### Compare
 
@@ -102,7 +102,7 @@ Click "Compare" on two applicant cards to see them side by side: fit, utility, e
 
 ### Sort and filter
 
-Sort the cards by Fit (utility plus experience; ties go to the higher M+ rating), M+ rating or item level, and tick "Hide Poor" to hide applicants rated Poor. The panel beside the Group Finder keeps its fit order.
+Sort the cards by Fit (utility plus experience; ties go to the higher M+ rating), M+ rating or item level, and tick "Hide Poor" to hide applicants rated Poor (a player in the Fill plan always shows). The panel beside the Group Finder keeps its fit order.
 
 ### Opens on its own
 
