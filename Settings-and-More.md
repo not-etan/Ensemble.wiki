@@ -14,7 +14,7 @@ Every Mythic+ key you start is recorded on your own machine when it ends (timed 
 
 ### Boss splits
 
-Each key also records when every boss died on the key's timer and the deaths in each stretch (from the key's own objectives, as Blizzard's tracker shows them, or the boss kill itself). The run shows a "Bosses:" line, each boss with the difference from your best timed run of that dungeon (amber slower, green faster). An over-time key with no utility gaps says where the time went: "the most time went between Merektha and Galvazzt (+4:00 vs your best timed +12, 4 deaths there)". A boss that died during a loading screen or a `/reload` is marked with `*`: its time is when it was seen. Anything the game hides inside a key is left out.
+Each key also records when every boss died on the key's timer and the deaths in each stretch (from the key's own objectives, as Blizzard's tracker shows them, or the boss kill itself). If the key's timer can't be read, the bosses are listed in the order they died, without times. The run shows a "Bosses:" line, each boss with the difference from your best timed run of that dungeon (amber slower, green faster). The run compared is your fastest timed run at the same key level, or at the nearest level you've timed (the higher one on a tie), so a +15 isn't measured against a +8; hover the line to see which run it is. An over-time key with no utility gaps says where the time went: "the most time went between Merektha and Galvazzt (+4:00 vs your best timed +12, 4 deaths there)". A boss that died during a loading screen or a `/reload` is marked with `*`: its time is when it was seen. Anything the game hides inside a key is left out.
 
 ### Season changes
 
