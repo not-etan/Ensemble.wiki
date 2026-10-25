@@ -6,15 +6,15 @@ In a party, or with a Group Finder listing, the slots fill with your real group;
 
 ### Planner
 
-Click a slot (tank / healer / 3 DPS) to pick a spec. Everything updates instantly. **Hover a spec in the slot menu** to preview what it would change before you pick it ("+ covers Poison dispel for Cytotoxin, + raid buff synergy, - adds a gap: ..., Net: +32 points"), including what it replaces. In an empty planner it shows only what the spec covers on its own.
+Click a slot (tank / healer / 3 DPS) to pick a spec. Everything updates instantly. **Hover a spec in the slot menu** to preview what it would change before you pick it ("+ covers Poison dispel for Cytotoxin, + raid buff synergy, - adds a gap: ..., Net: +32 points"), including what it replaces. In an empty planner it shows only what the spec covers on its own. **Saved players** (Settings > Saved players) who play the slot's role are listed at the top of the menu: pick one and the slot gets their spec (their default first) with their name on it.
 
 ### Saving
 
-Name a comp and **Save**; the **Saved** menu beside it loads, deletes or imports comps (a share string from **Export**). Loading a comp switches to the planner.
+Name a comp and **Save**; the **Saved** menu beside it loads, deletes or imports comps (a share string from **Export**). Loading a comp switches to the planner. A saved comp keeps who was in each slot, so "our usual team" loads in one click. Share strings carry specs only, never names.
 
 ### Your party
 
-The roster fills in automatically. Specs show as "spec pending" until they can be read; the dungeon follows your listing or the dungeon you're in.
+The roster fills in automatically. Specs show as "spec pending" until they can be read; the dungeon follows your listing or the dungeon you're in. A reserved slot (see *Reserve a slot* under Applicants) shows as "Reserved: Elemental Shaman (Ann)" and counts in Needs like a player; suggestions leave it alone.
 
 ### Layout
 

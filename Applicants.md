@@ -96,13 +96,29 @@ Tick "Auto-fill" on the band to be told when a full group passes, for this listi
 
 The first fill tries every invite on one click and checks a few seconds later that the game took them all. If it took only some, the button becomes "Invite next (2 of 4)" and invites one player per click from then on, until the next game update. `/ens verify` shows how the last fill went, and after a fill that sent every invite on one click it keeps saying so until the next game update.
 
+### Reserve a slot
+
+Hold an open slot for a friend who's joining, so Fill group plans and invites only the rest. Click **Reserve a slot** on the Fill group band (or in Settings > Fill group), pick their spec (required: it decides what the slot brings, and the role follows it) and, if you like, type their name: Saved players matching what you type are suggested, and picking one fills their name and default spec (you can still change it; their specs are listed first). "Save this player" (ticked) adds a new name, or a spec that isn't on their list yet, to Saved players. The reserved slot counts like a player for Needs, the strictness check and the musts (dependable sources only, as for applicants). Applicants who only fit that role rate Poor with "the last DPS slot is reserved"; if your friend applies through the listing, their card says the slot is theirs and Invite still works. The band says "Group ready (1 slot reserved for Ann)", or "Every open slot is reserved" when there's nothing left to fill. You can reserve more than one slot (a duo). A reservation ends when that player joins (matched by name and realm), when you release it (the band's "Reserved" button: back to Fill group), when the group is full, or when the listing ends; a `/reload` while you're listed keeps it. Game limits: addons can't change your listing, so players keep applying for the reserved role, and an invite you send your friend outside the Group Finder isn't visible to addons, so you set the reservation yourself.
+
+### Past keys together
+
+From your own History, each applicant card, its breakdown and Blizzard's applicant tooltip say how your keys with them went: "With you: 2 timed, 1 over time" (nothing when you've shared no recorded key). Only keys recorded from 1.5.0 on count (they're saved with each player's name and realm, so two players with the same name on different realms stay apart). Settings > Group Finder sets what counts as a failed key: *Over time only* (the default), *Over time and abandoned*, or *Over time, and abandoned at +12 and up* (at high keys a group often abandons a key it can't time). History can't tell who left or why a key was abandoned. Someone counts as "failed with" when you have more failed keys with them than timed ones, so one bad key never outweighs good ones.
+
+### Past keys in Fill group
+
+Settings > Fill group has "Prefer players I've timed with" and "Players I've failed with: Lower priority / Skip", both off by default. Prefer and Lower priority only choose between groups that already pass: they never make a failing group pass or a passing group fail, so the key's needs always come first. Each player counts 5 points at Relaxed, 3 at Standard, and only breaks ties at Strict (Match the key level follows its level). Skip works like a filter: they stay on the list, dimmed and tagged SKIPPED with the reason ("past keys: 2 over time with you").
+
+### Past keys in the rating (optional)
+
+"Show past keys in pick ratings" (Settings > Group Finder, off by default) adds the same points to the fit score, with a "Past keys" step in *Why N?* after the experience step. Someone who fully closes a critical gap still never rates below anyone who doesn't. With it off, ratings are exactly as before.
+
 ### Compare
 
 Click "Compare" on two applicant cards to see them side by side: fit, utility, experience, M+ rating and item level (the better value in green), the missing utility only one of them brings, the dungeon needs each one closes, their overlaps, and a one-line verdict. Pinning a third replaces the oldest; click "Pinned" to unpin.
 
 ### Sort and filter
 
-Sort the cards by Fit (utility plus experience; ties go to the higher M+ rating), M+ rating or item level, and tick "Hide Poor" to hide applicants rated Poor (a player in the Fill plan always shows). The panel beside the Group Finder keeps its fit order.
+Sort the cards by Fit (utility plus experience; ties go to the higher M+ rating), M+ rating, item level or **Past keys** (players you've timed keys with first), and tick "Hide Poor" to hide applicants rated Poor (a player in the Fill plan always shows). The panel beside the Group Finder keeps its fit order.
 
 ### Opens on its own
 
