@@ -6,7 +6,7 @@ Every boss in the 8 Season 2 dungeons (28 in all) has a short card: lines for ev
 
 *"Open boss cards" on the Dungeon tab, or Settings > Boss cards > "Open the boss window"*
 
-A small window that opens when you enter a Season dungeon and shows the first boss not yet killed. When a boss dies, it turns to the next card. `<` and `>` flip through the bosses by hand. Where a dungeon lets you choose the boss order (Dungeon tab), the window follows your order. Progress survives a `/reload` and starts over with a new key or another dungeon. Outside a dungeon, "Open the boss window" shows the dungeon you're checking (pick another in the dungeon picker).
+A small window that opens when you enter a Season dungeon and shows the first boss not yet killed. When a boss dies, it turns to the next card: the kill is matched by the game's encounter ID first, then the boss's name, so it works even when the game hides the name; it also catches up from the key's objectives (what Blizzard's tracker shows), for example after a `/reload`. `<` and `>` flip through the bosses by hand. Where a dungeon lets you choose the boss order (Dungeon tab), the window follows your order. Progress survives a `/reload` and starts over with a new key or another dungeon. Outside a dungeon, "Open the boss window" shows the dungeon you're checking (pick another in the dungeon picker).
 
 ### What it shows
 
@@ -34,7 +34,7 @@ Every card sits in the walkthrough where you meet that boss, with Edit card, Pos
 
 ### Checking it
 
-`/ens verify` checks the boss window's events and the encounter journal (each dungeon's journal entry and how it was found, and a warning when an entry is found but lists no bosses or abilities), and lists any unconfirmed boss lines.
+`/ens verify` checks the boss window's events, how this session's kills were matched (by encounter ID, by name, from the objectives, or by the card on screen when neither matched), and the encounter journal (each dungeon's journal entry and how it was found, and a warning when an entry is found but lists no bosses or abilities), and lists any unconfirmed boss lines.
 
 ---
 

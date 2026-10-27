@@ -6,7 +6,7 @@ In a party, or with a Group Finder listing, the slots fill with your real group;
 
 ### Planner
 
-Click a slot (tank / healer / 3 DPS) to pick a spec. Everything updates instantly. **Hover a spec in the slot menu** to preview what it would change before you pick it ("+ covers Poison dispel for Cytotoxin, + raid buff synergy, - adds a gap: ..., Net: +32 points"), including what it replaces. In an empty planner it shows only what the spec covers on its own. **Saved players** (Settings > Saved players) who play the slot's role are listed at the top of the menu: pick one and the slot gets their spec (their default first) with their name on it.
+Click a slot (tank / healer / 3 DPS) to pick a spec. Everything updates instantly. **Hover a spec in the slot menu** to preview what it would change before you pick it ("+ covers Poison dispel for Cytotoxin, + raid buff synergy, - adds a gap: ..., Net: +32 points"), including what it replaces. In an empty planner it shows only what the spec covers on its own. **Saved players** (Settings > Saved players) who play the slot's role are listed at the top of the menu: pick one and the slot gets their spec (their default first) with their name on it. **Pick a friend or guildmate...** (the second entry) opens a list of your friends, Battle.net friends and guild, showing only classes that can fill that slot's role (tick "Show offline" to plan with someone who isn't on); pick a name, then their spec. Picking someone doesn't save them.
 
 ### Saving
 
