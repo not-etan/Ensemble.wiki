@@ -17,10 +17,18 @@ Copy the `Ensemble` folder into `World of Warcraft/_retail_/Interface/AddOns/` s
 
 ### Opening it
 
-`/ens` opens the window (also the minimap button, which shows the addon's logo, or the Addon Compartment menu). The first time, a seven-step tour points out the tabs, the dungeon picker, the slots, Needs, the Plan tab, the Applicants tab and the glossary (Skip ends it; replay it from Settings > General). Messages the addon prints in your own chat start with its emblem and "Ensemble:"; posts to party chat are plain text starting with "[Ensemble]".
+`/ens` opens the window (also the minimap button, which shows the addon's logo, or the Addon Compartment menu). The first time, a short tour takes you through the tabs (see *Tour and tips*). Messages the addon prints in your own chat start with its emblem and "Ensemble:"; posts to party chat are plain text starting with "[Ensemble]".
 
 > [!TIP]
-> New here? The tour runs the first time you open the window. Replay it any time from Settings > General.
+> New here? The tour runs the first time you open the window, and a short tip shows the first time something comes up. Replay the tour any time from Settings > General.
+
+### Tour and tips
+
+The tour is five steps, one for each tab (Composition, Applicants, Dungeon, Plan, History), each naming the question that tab answers and outlining where to look. It runs the first time you open the window; Skip ends it, and Settings > General > *Take the tour* replays it. After that, a short **tip** shows the first time something comes up: when you host a listing (Fill group, on the Applicants tab), when the boss window opens, after your first recorded key (the History tab) and the first time you reserve a slot. Each tip shows once; *Got it* closes it and *No more tips* turns them off. Settings > General has *Show tips* and *Show tips again* (every tip once more). The tour, tips and What's new never open in combat or inside a key: they wait for the next time.
+
+### What's new
+
+After an update, the first time you open the window shows its highlights, once. If you skipped versions, you get every one since the last you saw, newest first. *What's new* in the title bar (beside `?`) brings the list back; a dot on it means there's something you haven't seen yet (for example when the window opened on the Applicants tab for a new listing). *Show me* under a highlight points it out in the window. A fresh install gets the tour instead. Smaller updates with no highlights don't open it. The full list of changes for each version is in the changelog.
 
 ### Who it's for
 
