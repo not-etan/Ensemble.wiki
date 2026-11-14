@@ -6,7 +6,7 @@ Every need, grouped like Needs, with a switch per group and per need: untick one
 
 ### Weekly affixes
 
-This week's affixes are read from the game and filtered by key level (+5 to +11 the week's Xal'atath's Bargain, +7 Fortified or Tyrannical, +10 both, +12 Xal'atath's Guile instead of the Bargain). Needs shows "Affixes at +N" with each active affix and its advice, and the utility they call for appears in the matching need's row, tagged "(affix: ...)". Those needs flow into the analysis, the assignments and applicant ratings. The level comes from the Applicants tab's setting or your own keystone; when unknown it assumes +10 and says so.
+This week's affixes are read from the game and filtered by key level (+5 to +11 the week's Xal'atath's Bargain, +7 Fortified or Tyrannical, +10 both, +12 Xal'atath's Guile instead of the Bargain). Needs shows "Affixes at +N" with each active affix and its advice, and the utility they call for appears in the matching need's row, tagged "(affix: ...)". Those needs flow into the analysis, the assignments and applicant ratings. The level comes from the Applicants tab's setting, then the key that is running in that dungeon (so it's right inside someone else's key too), then your own keystone; when unknown it assumes +10 and says so.
 
 ### History
 
@@ -30,7 +30,7 @@ Settings > Appearance sets the accent color with a color wheel, a hex box (e.g. 
 
 ### Settings
 
-One window with sections down the left: *General* (presets, which group Composition and Plan show, summary view, explanations, auto dungeon, auto-open on listing, minimap button, the tour and tips), *What to check*, *Group Finder* (applicant panels and tooltips, past keys together, listing markers, the Sign Up line), *Fill group* (how complete the group must be, reserved slots, the musts per dungeon, who can be invited, one player per class in each role, past keys, Auto-fill), *Saved players* (people you play with: add, default spec, more specs, remove; kept on this computer for all your characters, never in `/ens verify`, `/ens report`, party posts or share strings), *Party chat*, *Boss cards* (auto-open, all roles, fade in combat, lock, text size), *Appearance* and *Data* (record keys, clear history, reset everything, copy a bug report, Sources). Resetting everything (also `/ens reset confirm`) wipes saved comps, the planner comp, every setting, run history, saved players and reserved slots, boss-card edits, Bloodlust timing, boss order, Fill group musts, the tips you've seen and the error log, and clears this session's hand-picked assignments and boss progress; it can't be undone. Hover any option for a one-line explanation; each section has its own *Reset section*. **Presets:** *Learning* or *Expert*, then adjust anything. The addon is also listed in Blizzard's Options > AddOns.
+One window with sections down the left: *General* (presets, which group Composition and Plan show, summary view, explanations, auto dungeon, auto-open on listing, minimap button, the tour and tips), *What to check*, *Group Finder* (applicant panels and tooltips, past keys together, listing markers, the Sign Up line), *Fill group* (how complete the group must be, reserved slots, the musts per dungeon, who can be invited, one player per class in each role, past keys, Auto-fill), *Saved players* (people you play with: add, default spec, more specs, remove; kept on this computer for all your characters, never in `/ens report`, party posts or share strings), *Party chat*, *Boss cards* (auto-open, all roles, fade in combat, lock, text size), *Appearance* and *Data* (record keys, clear history, reset everything, copy a bug report, Sources). Resetting everything (also `/ens reset confirm`) wipes saved comps, the planner comp, every setting, run history, saved players and reserved slots, boss-card edits, Bloodlust timing, boss order, Fill group musts, the tips you've seen and the error log, and clears this session's hand-picked assignments and boss progress; it can't be undone. Hover any option for a one-line explanation; each section has its own *Reset section*. **Presets:** *Learning* or *Expert*, then adjust anything. The addon is also listed in Blizzard's Options > AddOns.
 
 > [!WARNING]
 > Resetting everything can't be undone.
@@ -41,8 +41,7 @@ One window with sections down the left: *General* (presets, which group Composit
 |---|---|
 | `/ens` | Open or close the window |
 | `/ens minimap` | Show or hide the minimap button |
-| `/ens verify` | Check the addon against your game client |
-| `/ens report` | Build a bug report to copy |
+| `/ens report` | Check the addon against your game and build a report to copy |
 | `/ens reset confirm` | Reset all saved data and settings |
 | `/ens help` | List these commands |
 

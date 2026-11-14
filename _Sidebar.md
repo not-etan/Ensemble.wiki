@@ -9,7 +9,6 @@
 - [[🗝️ Plan|Plan]]
 - [[⚙️ Settings and More|Settings-and-More]]
 - [[🐉 Boss Cards|Boss-Cards]]
-- [[🩺 Checking Against Your Client|Checking-Against-Your-Client]]
 - [[🐞 Reporting a Problem|Reporting-a-Problem]]
 - [[⚖️ License|License]]
 

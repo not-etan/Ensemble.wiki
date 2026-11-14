@@ -34,8 +34,8 @@ Every card sits in the walkthrough where you meet that boss, with Edit card, Pos
 
 ### Checking it
 
-`/ens verify` checks the boss window's events, how this session's kills were matched (by encounter ID, by name, from the objectives, or by the card on screen when neither matched), and the encounter journal (each dungeon's journal entry and how it was found, and a warning when an entry is found but lists no bosses or abilities), and lists any unconfirmed boss lines.
+`/ens report` checks the boss window's events, how this session's kills were matched (by encounter ID, by name, from the objectives, or by the card on screen when neither matched), and the encounter journal (each dungeon's journal entry and how it was found, and a warning when an entry is found but lists no bosses or abilities), and lists any unconfirmed boss lines.
 
 ---
 
-← [[⚙️ Settings and More|Settings-and-More]] · [[🩺 Checking Against Your Client|Checking-Against-Your-Client]] →
+← [[⚙️ Settings and More|Settings-and-More]] · [[🐞 Reporting a Problem|Reporting-a-Problem]] →

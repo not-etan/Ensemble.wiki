@@ -40,7 +40,7 @@ Newer players learning how each dungeon works, players pushing toward +12 and be
 
 ### Data date
 
-The Dungeon tab, Settings > Data, `/ens report` and `/ens verify` show which patch the data is for and the newest Blizzard hotfix post it was checked against.
+The Dungeon tab, Settings > Data and `/ens report` show which patch the data is for and the newest Blizzard hotfix post it was checked against.
 
 ### Sources
 
@@ -60,7 +60,6 @@ A *need* is something a group should be able to do (Bloodlust, Poison dispel, ki
 - [[🗝️ Plan|Plan]]
 - [[⚙️ Settings and More|Settings-and-More]]
 - [[🐉 Boss Cards|Boss-Cards]]
-- [[🩺 Checking Against Your Client|Checking-Against-Your-Client]]
 - [[🐞 Reporting a Problem|Reporting-a-Problem]]
 - [[⚖️ License|License]]
 

@@ -11,19 +11,27 @@ While you host a listing, every applicant (or premade applying together) gets a 
 
 ### Fit score
 
-Every rating is shown with an icon and the word, plus a score from 0 to 100. 100 is as good as the best spec of their role could be for this slot, 0 no better than the weakest. Applicants whose role is already filled are always Poor.
+Every rating is shown with an icon and the word, plus a score from 0 to 100. With a lot at stake, 100 is as good as the best spec of their role could be for this slot and 0 no better than the weakest. Applicants whose role is already filled are always Poor.
 
 ### Group after
 
 A separate line in plain words says whether the group is OK once they join: "Ready", or what's left ("1 missing (Poison dispel), 1 thin (Interrupt), 1 slot open"). It uses the same needs as the Needs panel and is never a second score. It's on every applicant card, each row under the Composition slots (short form, the full line on hover), each row of the panel beside the Group Finder, Compare, the breakdown and Blizzard's applicant tooltip.
 
-### No real difference
+### What the score measures
 
-When the best and weakest pick for the slot are less than 5 points apart, everyone gets the same rating and the card says to decide on experience (the list is then ordered by experience).
+The gaps a player closes for your group, counted by how serious each one is: a critical gap counts 5, a high one 4, a medium one 2 and a low one half a point. A need that is only thin counts less than half of a missing one (a little more from +12), and raid buff synergy adds a little. So a bigger fix still rates higher, but one very heavy mechanic no longer pushes every other useful pick down to Poor: a player who brings your only battle rez reads Good even when someone else covers a critical dispel.
+
+### How much is at stake
+
+The full 0-100 scale is used only when the best and the weakest pick are far apart (more than one high-severity fix). When little separates them, ratings stay close together around 70 instead of being stretched from 0 to 100, and when almost nothing does, the card says there's no real difference and to decide on experience. Experience still counts in the score either way.
+
+### Groups applying together
+
+A premade gets one rating for the slots it would fill, measured against the best and the weakest group that could really fill those slots. It answers "how good is this pair for these two slots", not "how good is each member": once one of them fixes your biggest gap, even the best possible partner adds little, so a pair can rate higher than its two members would alone.
 
 ### Critical gaps first
 
-A critical gap is a critical dungeon need that's missing, or a critical gap such as no interrupts. An applicant who **fully** closes one, with a dependable ability of their own, never rates below anyone who doesn't, whatever their experience. One who only **partly** closes it, with a weaker source (a talent, a pet, a long cooldown, a conditional or unconfirmed ability, or a spec the game hasn't shared yet: a Shadow Priest's Mass Dispel, a Warlock's Imp), still gets credit for it, but less: at least halfway between the weakest pick and the best pick that closes nothing, and never raised past that. In Temple of Sethraliss with a Protection and a Fury Warrior at +12, a Shadow Priest covering Imbued Conduction with Mass Dispel alone rates 50 (Good) instead of tying the Elemental Shaman's 100.
+A critical gap is a critical dungeon need that's missing, or a critical gap such as no interrupts. An applicant who **fully** closes one, with a dependable ability of their own, never rates below anyone who doesn't, whatever their experience. One who only **partly** closes it, with a weaker source (a talent, a pet, a long cooldown, a conditional or unconfirmed ability, or a spec the game hasn't shared yet: a Shadow Priest's Mass Dispel, a Warlock's Imp), still gets credit for it, but less: at least halfway between the weakest pick and the best pick that closes nothing, and never raised past that. In Temple of Sethraliss with a Protection and a Fury Warrior at +12, a Shadow Priest covering Imbued Conduction with Mass Dispel alone rates Good, well below the Elemental Shaman's 100.
 
 ### Experience
 
@@ -39,7 +47,7 @@ The "What we need" button (Applicants tab, the panel by the Group Finder, and th
 
 ### Why this score
 
-*Why 78?* under the rating opens the score taken apart: each gap the applicant closes or opens and how much it counts ("+24.0 covers Poison dispel for Cytotoxin"), raid buff synergy, then each step that leads to the final score: where they sit between the best and weakest pick for their role, how their experience blends in, and the critical-gap rule when it applies.
+*Why 78?* under the rating opens the score taken apart: each gap the applicant closes or opens and how many points it counts ("+4 fixes missing battle rez", "+2 shores up Magic dispel for Imbued Conduction"), raid buff synergy, then each step that leads to the final score: where they sit between the best and weakest pick for their role, how much is at stake, how their experience blends in, and the critical-gap rule when it applies. For a group applying together it names the best group it was measured against.
 
 ### Waiting time
 
@@ -74,7 +82,7 @@ Each applicant card (and each row under the Composition slots) has an Invite but
 
 ### Fill group
 
-A band at the top of the applicant cards looks for a full group among your applicants (your party, anyone already invited, and applicants for every open slot: always one tank, one healer and three DPS) that covers what the key needs, and invites it with one click: the **Fill group (4)** button glows while a group passes, the four cards are tagged IN PLAN, and a dot shows on the Applicants tab when you're on another tab. Click the band for the full plan: each player, the group after they join, why this group (the highest total fit of the groups that pass, and the next best), and who was skipped. When nothing passes yet, the closest group's cards are tagged **CLOSEST** (hover the tag for a one-line summary) and the band says how short it is ("Closest group: short of 1 - passes Standard"). The plan lists that group and each thing it's short of once, with the rule it breaks ("Thin Kick rotation: Strict wants it not thin", "No Bloodlust: a must; nobody applying brings it (Shaman, Mage, Evoker or Hunter)"), says when a lower level would let it through ("would pass at Standard"), and names a group that would pass with a repeat class when that's the only thing in the way (see below). When there aren't enough applicants for a full group yet, it shows the **best so far** for each open slot that has applicants and which slots nobody is applying for. These are shown so you can invite by hand if you want to; Fill group itself still only invites a full group that passes. The line under the dungeon picker adds the pool check: "Pool covers every need", or "Nobody applying brings: Bloodlust". The click plans again on the latest applicants and invites only if the group is the one you saw; right after the plan changes, the button waits a moment so a click never lands on a group you didn't see. If someone declines, the slot reopens and the plan picks a replacement by the same rules. Never a partial group: nothing is invited until a full one passes. Ensemble only invites when you click.
+A band at the top of the applicant cards looks for a full group among your applicants (your party, anyone already invited, and applicants for every open slot: always one tank, one healer and three DPS) that covers what the key needs, and invites it with one click: the **Fill group (4)** button glows while a group passes, the four cards are tagged IN PLAN, and a dot shows on the Applicants tab when you're on another tab. Click the band for the full plan: each player, the group after they join, why this group (the highest total fit of the groups that pass, and the next best; a group applying together has one rating, counted once for each of its players, so a strong pair competes fairly with two single applicants), and who was skipped. When nothing passes yet, the closest group's cards are tagged **CLOSEST** (hover the tag for a one-line summary) and the band says how short it is ("Closest group: short of 1 - passes Standard"). The plan lists that group and each thing it's short of once, with the rule it breaks ("Thin Kick rotation: Strict wants it not thin", "No Bloodlust: a must; nobody applying brings it (Shaman, Mage, Evoker or Hunter)"), says when a lower level would let it through ("would pass at Standard"), and names a group that would pass with a repeat class when that's the only thing in the way (see below). When there aren't enough applicants for a full group yet, it shows the **best so far** for each open slot that has applicants and which slots nobody is applying for. These are shown so you can invite by hand if you want to; Fill group itself still only invites a full group that passes. The line under the dungeon picker adds the pool check: "Pool covers every need", or "Nobody applying brings: Bloodlust". The click plans again on the latest applicants and invites only if the group is the one you saw; right after the plan changes, the button waits a moment so a click never lands on a group you didn't see. If someone declines, the slot reopens and the plan picks a replacement by the same rules. Never a partial group: nothing is invited until a full one passes. Ensemble only invites when you click.
 
 ### How complete the group must be
 
@@ -94,7 +102,7 @@ When two applicants (or two whole groups) rate the same, the one with the higher
 
 ### Who can be invited
 
-A minimum M+ rating and a minimum item level, each from *Suggested for the key* (the rating from timing every dungeon two levels below the key, the item level that a key two levels lower drops at the end of the run, read from the game; both off up to +6), *From my listing* (your listing's own minimums) or *Custom*. The "-" and "+" buttons switch to Custom, starting from the number shown. When the game gives no end-of-dungeon item level (it answers 0 in patch 12.1.5), the suggestion uses this season's loot table instead: 295 at +2 up to 311 at +10 and up, so the suggested minimum stops rising at +12. `/ens verify` says which one it used. Also skip players with the game's leaver flag, and players the game sends no rating or item level for. A premade applying together is all or nothing. Skipped applicants stay on the list, dimmed, tagged SKIPPED with the reason.
+A minimum M+ rating and a minimum item level, each from *Suggested for the key* (the rating from timing every dungeon two levels below the key, the item level that a key two levels lower drops at the end of the run, read from the game; both off up to +6), *From my listing* (your listing's own minimums) or *Custom*. The "-" and "+" buttons switch to Custom, starting from the number shown. When the game gives no end-of-dungeon item level (it answers 0 in patch 12.1.5), the suggestion uses this season's loot table instead: 295 at +2 up to 311 at +10 and up, so the suggested minimum stops rising at +12. `/ens report` says which one it used. Also skip players with the game's leaver flag, and players the game sends no rating or item level for. A premade applying together is all or nothing. Skipped applicants stay on the list, dimmed, tagged SKIPPED with the reason.
 
 ### Auto-fill
 
@@ -102,7 +110,7 @@ Tick "Auto-fill" on the band to be told when a full group passes, for this listi
 
 ### One click or one per click
 
-The first fill tries every invite on one click and checks a few seconds later that the game took them all. If it took only some, the button becomes "Invite next (2 of 4)" and invites one player per click from then on, until the next game update. `/ens verify` shows how the last fill went, and after a fill that sent every invite on one click it keeps saying so until the next game update.
+The first fill tries every invite on one click and checks a few seconds later that the game took them all. If it took only some, the button becomes "Invite next (2 of 4)" and invites one player per click from then on, until the next game update. `/ens report` shows how the last fill went, and after a fill that sent every invite on one click it keeps saying so until the next game update.
 
 ### Reserve a slot
 
