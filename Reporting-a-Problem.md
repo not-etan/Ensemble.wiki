@@ -14,7 +14,7 @@ Addon version, client build and language, the data's date, the time;
 
 ### Right now
 
-The open tab, the window size, text size, interface scale and screen size; the dungeon being checked and the key level, each with where it came from; whether you're in a key (its level and affixes); your group's size and how many specs are known; whether Composition shows your party or the planner; hosting (how many applications, the sort, the Fill plan, Auto-fill, reserved slots, as counts); the boss window (open or not, which boss, its size and text); your spec and role. The planner slots and the last group checked are **specs only (never player names)**, never counting an applicant you're only previewing;
+The open tab, the window size, text size, interface scale and screen size; the dungeon being checked and the key level, each with where it came from; whether you're in a key (its level and affixes); your group's size and how many specs are known; whether Composition shows your party or the planner; hosting (how many applications, the sort, the Fill plan, Auto-fill, reserved slots, as counts); the boss window (open or not, which boss, whether it's on the trash or the card, its size and text); which view each tab is on, the Dungeon tab's role filter, and how many trash rows you've hidden or moved (counts only); your spec and role. The planner slots and the last group checked are **specs only (never player names)**, never counting an applicant you're only previewing;
 
 ### Problems
 

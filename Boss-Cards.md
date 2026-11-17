@@ -6,9 +6,13 @@ Every boss in the 8 Season 2 dungeons (28 in all) has a short card: lines for ev
 
 *"Open boss cards" on the Dungeon tab, or Settings > Boss cards > "Open the boss window"*
 
-A small window that opens when you enter a Season dungeon and shows the first boss not yet killed. When a boss dies, it turns to the next card: the kill is matched by the game's encounter ID first, then the boss's name, so it works even when the game hides the name; it also catches up from the key's objectives (what Blizzard's tracker shows), for example after a `/reload`. `<` and `>` flip through the bosses by hand. Where a dungeon lets you choose the boss order (Dungeon tab), the window follows your order. Progress survives a `/reload` and starts over with a new key or another dungeon. Outside a dungeon, "Open the boss window" shows the dungeon you're checking (pick another in the dungeon picker).
+A small window that opens when you enter a Season dungeon. It shows the trash on the way to the first boss not yet killed ("On the way to Galvazzt"), turns to that boss's card when the boss is pulled (a wipe keeps the card), and after the kill shows the trash on the way to the next one. After a `/reload` mid-fight it opens on the card. The kill is matched the kill is matched by the game's encounter ID first, then the boss's name, so it works even when the game hides the name; it also catches up from the key's objectives (what Blizzard's tracker shows), for example after a `/reload`. `<` and `>` page by hand through the trash sections and boss cards, in order. Where a dungeon lets you choose the boss order (Dungeon tab), the window follows your order. Progress survives a `/reload` and starts over with a new key or another dungeon. Outside a dungeon, "Open the boss window" shows the dungeon you're checking (pick another in the dungeon picker).
 
-### What it shows
+### On the trash
+
+The section's rows from the Dungeon tab (the guides' sections with your changes): a LUST row when your Bloodlust is planned there, your casts first on the accent band ("yours with Cal"; for a dispel, your backup or "no backup"), the other critical and high rows with who takes each, then one "+ N more" line naming the rest with their owners; tanks also see the tank busters. Alone, or before specs are read, it says what happens there without names. Rows for other roles are counted (the role button shows them), rows you hid are counted, and the last line names the next boss and whether Bloodlust is planned on it. Post isn't offered on a trash page; Edit opens that section's editor.
+
+### What it shows on a boss
 
 Your kick and dispel assignments on that boss from the plan first, on an accent-colored band tagged YOU or BACKUP (backups fainter), a LUST row where your Bloodlust plan uses it, then your role's lines and the ALL lines. The footer button switches to every role's lines. Assignments come from your party (specs read as on the Composition tab), or just you when you're solo, including any you changed by hand.
 

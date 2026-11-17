@@ -16,15 +16,31 @@ Name a comp and **Save**; the **Saved** menu beside it loads, deletes or imports
 
 The roster fills in automatically. Specs show as "spec pending" until they can be read; the dungeon follows your listing or the dungeon you're in. A reserved slot (see *Reserve a slot* under Applicants) shows as "Reserved: Elemental Shaman (Ann)" and counts in Needs like a player; suggestions leave it alone.
 
+### Essentials or Everything
+
+Composition, Dungeon and Plan each have an **Essentials / Everything** switch at the top right. *Essentials* (the default) shows what matters most: the critical and high rows in plain words, one line each, with everything else counted and named on a "+ N more" line, so nothing is hidden without a count. *Everything* shows every row, who covers it and why. Your choice is remembered for each tab; Settings > General can set all three at once.
+
 ### Layout
 
-A summary strip across the top; on the left the slots and, under them, suggestions for open slots (or your applicants while you host); on the right **Needs**: is this group OK for this dungeon?
+A summary strip across the top; on the left the slots and, under them, suggestions for open slots (or your applicants while you host); on the right, in Essentials, **what this group is missing**, or under Everything **Needs**: is this group OK for this dungeon?
+
+### Essentials, the strip
+
+A verdict in words: "Not ready for this +10 yet: 2 things missing", "Nearly there: 1 thing thin" or "Nothing missing or thin", with "Fix first:" (what's missing) and "Then (thin):" under it, and on the right how many needs are covered and how many slots are open.
+
+### Essentials, what's missing
+
+One row per missing or thin need: its status and severity as words, the cast that asks for it (and "+ N more" if several do), why it matters in a few words ("Only Holy Priest brings it (single point of failure)."), and which classes bring it, colored when they fit an open slot. Under them, the covered needs on one line ("Covered (14)"), the needs nobody brings and nothing asks for, raid buffs, and this week's affixes at the key level on one line (hover for what each changes). Click a row to open that need under Everything.
+
+### Essentials, best for the open slot
+
+Three classes per open role, each with one reason line (the gaps it closes first; raid buffs only when nothing else is left) and "(+N on hover)" for the rest; "+ N more classes" lists the others. In the planner, click a class to put its best spec in the slot.
 
 ### Learning mode (Settings > "Show explanations", on by default)
 
 Every need gets a plain-language line on what it is ("Removes Curses from your group. Only a few classes can."), and every dungeon cast says what it does and what to do ("Dispel every one or it stuns on expiry."). The Dungeon tab always shows the mechanic notes, since teaching is its job. Turn it off for the expert view: only the teaching text goes; no status, gap or coverer is ever hidden.
 
-### Summary strip
+### Summary strip (Everything)
 
 The dungeon and key level, counts of missing / thin / ok needs, one chip per key need (Lust, Brez, Kicks, Magic, Curse, Poison, Disease, AoE stop, Defensives; icon, word and color) and the biggest risks. Chips wrap onto extra rows when the window is narrow, so none is ever cut off. Click a chip to jump to that need under Needs; click the risks line to list every gap.
 
@@ -32,13 +48,9 @@ The dungeon and key level, counts of missing / thin / ok needs, one chip per key
 
 Each slot shows what that player brings (Kick, Lust, Brez, Magic...). A badge with "!" (amber) means they are the group's only source. Hover the slot for the full list.
 
-### Needs
+### Needs (Everything)
 
 One row per need, combining the generic check with everything the dungeon and this week's affixes ask for, so a need never appears in two places. Rows are grouped (Kicks & stops, Dispels, Survival, Throughput, Mobility & skips) and sorted MISSING, THIN, OK, NONE (nobody brings it and nothing here needs it). Every MISSING or THIN row is open and shows who covers it, what needs it ("Needed for:" each cast with severity, the reason it's short and any note), and **which classes can cover it** with which ability. Covered rows fold to one line with who covers them; click a row to open or fold it. "Expand all" opens every row and the "All gaps" list; "Collapse all" folds every row and closes every expanded list on the page. After either, clicking a single row still opens or folds just that row. Throughput also lists raid buffs and synergy.
-
-### Summary view
-
-Shows the strip and only the gap rows (with all their detail); a line says how many covered needs are hidden. "Full view" switches back.
 
 ### "+N more" everywhere expands
 
@@ -56,7 +68,7 @@ Shown with their icon in front and colored by type (see *Colors* below). Hover a
 
 The dungeon is picked for you. In the planner it's the dungeon of the keystone in your bags; for your party and on the Applicants tab it's the dungeon your group is listed for, or, with no listing, the dungeon you're standing in. The note beside the dropdown says which. Pick any of the eight Season 2 dungeons (each shown with its in-game dungeon icon) to override it, or "Auto" to go back. A party pick only lasts until the group's dungeon changes (a new listing or zoning into another dungeon); a planner pick lasts until you get a keystone for a different dungeon. Entries marked `[unconfirmed]` come from unverified data and never show as MISSING.
 
-### Suggested for open slots (left column)
+### Suggested for open slots (left column, Everything)
 
 For each empty slot's role, up to four classes ranked best fit first, each with the specs that fit best and a "Why:" note: the gaps it closes (dungeon needs first, e.g. "covers Poison dispel for Cytotoxin"; several casts of one need are listed together, "covers Interrupt for Seduction, Fel Missiles"), missing utility it adds ("adds battle rez"), and raid buff synergy with the players already in. Only empty slots get suggestions; players already in a slot are never suggested away. No duplicates: a class already filling a role isn't suggested for that role again, and each class appears once per role; the only exception is a different role (a Holy Paladin healer doesn't stop a Retribution Paladin being suggested for DPS). In the planner, click a class to put its best spec in the open slot. Under the suggestions, the planner shows your four most recent saved comps (click one to load it).
 
