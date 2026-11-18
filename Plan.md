@@ -33,7 +33,7 @@ Click an assignment line to choose who takes it. For a kick, click players to ad
 
 *the first button under the list, the default*
 
-Sends the critical and high casts with who owns them, casts with the same owners on one line ("KICK Essence Disruption + Lightning Bolt: Vengeance Demon Hunter, Retribution Paladin"), the Bloodlust line, and anything nobody in the group covers ("Nobody can remove ...", "Nobody can kick ..."). Usually about five lines; the row says how many. It's always this short, whatever the chat style.
+Sends the critical and high casts with who owns them, casts with the same owners on one line ("KICK Essence Disruption + Lightning Bolt: Vengeance Demon Hunter, Retribution Paladin"), the Bloodlust line, and anything nobody in the group covers ("Nobody can remove ...", "Nobody can kick ..."). When nobody can kick or dispel a cast but someone can stop it, the line says so: "STOP Paralyzing Shots (instead of a Magic dispel): Retribution Paladin". Usually about five lines; the row says how many. It's always this short, whatever the chat style.
 
 ### Post everything
 

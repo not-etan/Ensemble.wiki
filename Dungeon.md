@@ -4,7 +4,7 @@ A walkthrough of any Season dungeon, no group needed. Use it before you list a k
 
 ### Your brief
 
-One panel for your own spec in this dungeon. *Kick*: the critical and high casts your spec should kick ("First:"), then "When free:" for the rest. *Stop*: the casts to stop with your crowd control. *Dispel*: what you remove, with its type. *Defensive* (tanks) or *Tank busters* (healers). *Not yours, but know it*: the critical and high mechanics your spec can't answer, with what they need and who in the group can. Then "+ N more" counts what it leaves to the walkthrough, and the Bloodlust plan (click a line to change it). No group needed; in a group it follows the group's plan: "Yours to kick, shared with ..." names who you share a cast with, and it adds what you take when free and what you back up. Trash you've hidden is left out and counted.
+One panel for your own spec in this dungeon. *Kick*: the critical and high casts your spec should kick ("First:"), then "When free:" for the rest. *Stop*: the casts to stop with your crowd control. *Dispel*: what you remove, with its type. *Defensive* (tanks) or *Tank busters* (healers). *Not yours, but know it*: the critical and high mechanics that aren't yours, with what they need and who in the group takes them (a big kick someone else owns says so, and that you can kick it when theirs is down; for a DPS, the tank busters are named here too). Then "+ N more" counts the medium and low rows it leaves to the walkthrough, and the Bloodlust plan (click a line to change it). No group needed; in a group it follows the group's plan: "Yours to kick, shared with ..." names who you share a cast with, and it adds what you take when free and what you back up. Trash you've hidden is left out and counted.
 
 ### Best classes here
 
@@ -42,7 +42,7 @@ Where groups can choose which boss comes first, the bosses that can swap have "M
 
 ### Show: You / All / Tank / Healer / DPS
 
-*You* (the default) is your own spec's role. Each filters boss notes to that role plus everyone's, and needs to the ones that role handles or helps with (everyone kicks, stops, soothes, purges and frees; dispels are the healer's, and yours too when your own spec has that dispel; tank-damage needs are the tank's and healer's).
+*You* (the default) is your own spec's role. Each filters boss notes to that role plus everyone's, and needs to the ones that role handles or helps with (everyone kicks, stops, soothes, purges and frees; dispels are the healer's, and yours too when your own spec has that dispel; tank-damage needs are the tank's and healer's). In both views a critical row always shows, marked "not your role's, but know it" when it isn't yours, and the rows the filter leaves out are counted and named on one "+ N for other roles" line per section.
 
 ### Bloodlust
 
