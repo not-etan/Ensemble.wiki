@@ -1,6 +1,6 @@
 > 📥 **Who's applying, and who should you invite?**
 
-While you host a listing, every applicant (or premade applying together) gets a color-coded fit rating against your current party and the key you're running. The rating answers one question: **how good a pick is this person for this slot?**
+While you host a dungeon listing, every applicant (or premade applying together) gets a color-coded fit rating against your current party and the key you're running. The rating answers one question: **how good a pick is this person for this slot?** A listing for anything else (a raid, a quest, PvP or a custom group) gets none of this: no ratings, no panel by the Group Finder, no Fill group or Auto-fill, and the Applicants tab says why it's empty.
 
 | Rating | Color | Fit score |
 |---|---|---|

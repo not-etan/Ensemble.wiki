@@ -2,7 +2,7 @@
 
 ### Your party or the planner
 
-In a party, or with a Group Finder listing, the slots fill with your real group; otherwise they're the planner, where you pick specs yourself. The mode button in the bar (Automatic, Planner, My party) overrides the automatic choice. "Copy party" puts your current party into the planner.
+In a party, or with a Group Finder listing for a dungeon, the slots fill with your real group; otherwise they're the planner, where you pick specs yourself. The mode button in the bar (Automatic, Planner, My party) overrides the automatic choice. "Copy party" puts your current party into the planner.
 
 ### Planner
 
